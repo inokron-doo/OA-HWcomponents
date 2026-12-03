@@ -1,0 +1,52 @@
+{
+  "title": "SFS LoRa Sensor Network Node Hardware",
+  "description": "Open hardware design of the SFS dual-role LoRa node for feed-level and microclimate measurement.",
+  "creators": [
+    {
+      "name": "Velez Vörös, Gusztáv"
+    },
+    {
+      "name": "Lah, Filip"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Rode, Martin",
+      "affiliation": "Inokron d.o.o.",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Novak, Jure",
+      "affiliation": "Inokron d.o.o.",
+      "type": "ProjectLeader"
+    },
+    {
+      "name": "Inokron d.o.o.",
+      "type": "RightsHolder"
+    }
+  ],
+  "license": "cern-ohl-s-2.0",
+  "keywords": [
+    "OpenAgri",
+    "SIP13",
+    "precision livestock farming",
+    "feed monitoring",
+    "open hardware",
+    "LoRa",
+    "PCB"
+  ],
+  "upload_type": "other",
+  "access_right": "open",
+  "language": "eng",
+  "grants": [
+    {
+      "id": "10.13039/501100000780::101134083"
+    }
+  ],
+  "notes": "Developed by Inokron d.o.o. under the OpenAgri project (SIP13), funded by the European Union.",
+  "communities": [
+    {
+      "identifier": "openagri"
+    }
+  ]
+}
